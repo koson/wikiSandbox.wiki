@@ -1,3 +1,21 @@
 # Welcome to the wikiSandbox wiki!
 
 เนื้อหาในบทนี้ จะกล่าวถึงอิเล็กทรอนิกส์กำลังโดยสังเขป ประกอบด้วยความหมาย คำจำกัดความ การนำไปประยุกต์ใช้ใช้งาน ตลอดจนอุปกรณ์และวงจรอิเล็กทรอนิกส์กำลังชนิดต่างๆ ซึ่งจะได้กล่าวถึงรายละเอียดตามลำดับ
+<table>
+  <thead>
+    <tr>
+      <td>Tech</td>
+      <td>Version</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Visual Studio</td>
+      <td>2013 Ultimate</td>
+    </tr>
+    <tr>
+      <td>.Net Framework</td>
+      <td>4.5XX</td>
+    </tr>
+  </tbody>
+</table>
